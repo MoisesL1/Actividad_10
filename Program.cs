@@ -1,4 +1,4 @@
-﻿Dictionary<int, string> estudiantes = new Dictionary<int, string>();
+﻿Dictionary<int, string> productos = new Dictionary<int, string>();
 
 Console.WriteLine("Ingrese la cantidad de estudiantes: ");
 int cant = int.Parse(Console.ReadLine());
@@ -12,7 +12,7 @@ for (int x = 0; x < cant; x++)
         Console.WriteLine("Ingrese el ID: ");
         id = int.Parse(Console.ReadLine());
 
-        bool existe = estudiantes.ContainsKey(id);
+        bool existe = productos.ContainsKey(id);
 
         if (existe == true)
         {
@@ -27,8 +27,21 @@ for (int x = 0; x < cant; x++)
 
             val = 0;
 
-            estudiantes.Add(id, nombre);
+            productos.Add(id, nombre);
         }
     }
     while(val == 1);
+}
+
+Console.WriteLine("Ingrese el ID: ");
+id = int.Parse(Console.ReadLine());
+
+if(productos.ContainsKey(id) == true)
+{
+    productos.Remove(id);
+}
+
+else
+{
+    Console.WriteLine("Ingreso un ID invalido. ");
 }
