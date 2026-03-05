@@ -28,7 +28,7 @@ for (int x = 0; x < cant; x++)
 
             val = 0;
 
-            estudiantes.Add(nombre, val);
+            estudiantes.Add(nombre, nota);
         }
     }
     while(val == 1);
