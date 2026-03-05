@@ -15,3 +15,20 @@ for(int x = 0; x < cant; x++)
     empleados.Add(id, nombre);
 }
 
+Console.WriteLine("Ingrese el ID: ");
+id = int.Parse(Console.ReadLine());
+
+bool existe = empleados.ContainsKey(id);
+
+if (existe == true)
+{
+    Console.WriteLine("Ingrese el nuevo nombre: ");
+    empleados[id] = Console.ReadLine();
+}
+
+else if (existe == false)
+{
+    Console.WriteLine("Ingreso un ID que no existe. ");
+}
+
+Console.WriteLine($"El nuevo nombre es: {empleados[id]}. ");
