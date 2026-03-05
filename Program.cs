@@ -8,13 +8,13 @@ int val;
 
 for (int x = 0; x < cant; x++)
 {
-    Console.WriteLine("Ingrese el nombre: ");
-    nombre = Console.ReadLine();
-
-    bool existe = estudiantes.ContainsKey(nombre);
-
     do
     {
+        Console.WriteLine("Ingrese el nombre: ");
+        nombre = Console.ReadLine();
+
+        bool existe = estudiantes.ContainsKey(nombre);
+
         if (existe == true)
         {
             Console.WriteLine("Ingreso un nombre ya existente. ");
