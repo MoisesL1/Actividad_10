@@ -1,34 +1,33 @@
-﻿Dictionary<string, double> estudiantes = new Dictionary<string, double>();
+﻿Dictionary<int, string> estudiantes = new Dictionary<int, string>();
 
 Console.WriteLine("Ingrese la cantidad de estudiantes: ");
 int cant = int.Parse(Console.ReadLine());
 
-string nombre;
-int val;
+int val, id;
 
 for (int x = 0; x < cant; x++)
 {
     do
     {
-        Console.WriteLine("Ingrese el nombre: ");
-        nombre = Console.ReadLine();
+        Console.WriteLine("Ingrese el ID: ");
+        id = int.Parse(Console.ReadLine());
 
-        bool existe = estudiantes.ContainsKey(nombre);
+        bool existe = estudiantes.ContainsKey(id);
 
         if (existe == true)
         {
-            Console.WriteLine("Ingreso un nombre ya existente. ");
+            Console.WriteLine("Ingreso un ID ya existente. ");
             val = 1;
         }
 
         else
         {
-            Console.WriteLine("Ingrese la nota: ");
-            int nota = int.Parse(Console.ReadLine());
+            Console.WriteLine("Ingrese el nombre: ");
+            string nombre = Console.ReadLine();
 
             val = 0;
 
-            estudiantes.Add(nombre, val);
+            estudiantes.Add(id, nombre);
         }
     }
     while(val == 1);
