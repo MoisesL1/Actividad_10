@@ -1,12 +1,16 @@
-﻿Dictionary<int, string> estudiantes = new Dictionary<int, string>();
+﻿Dictionary<int, string> productos = new Dictionary<int, string>();
 
-estudiantes.Add(1, "Moisés");
-estudiantes.Add(2, "Pedro");
-estudiantes.Add(3, "Carlos");
-estudiantes.Add(4, "Marcos");
-estudiantes.Add(5, "Fernando");
+Console.WriteLine("Ingrese la cantidad de productos: ");
+int cant = int.Parse(Console.ReadLine());
 
-foreach(var item in estudiantes)
+int id;
+
+for(int x = 0; x < cant; x++)
 {
-    Console.WriteLine($"ID: {item.Key}, Nombre: {item.Value}");
+    Console.WriteLine("Ingrese el ID: ");
+    id = int.Parse(Console.ReadLine());
+    Console.WriteLine("Ingrese el nombre: ");
+    string nombre = Console.ReadLine();
+
+    productos.Add(id, nombre);
 }
