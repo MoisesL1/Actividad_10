@@ -26,7 +26,14 @@ for(int x = 0; x < cant; x++)
             string nombre = Console.ReadLine();
 
             val = 0;
+
+            productos.Add(id, nombre);
         }
     }
     while(val == 1);
+}
+
+foreach(var item in productos)
+{
+    Console.WriteLine($"ID: {item.Key}, Nombre: {item.Value}. ");
 }
