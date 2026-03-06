@@ -3,14 +3,30 @@
 Console.WriteLine("Ingrese la cantidad de productos: ");
 int cant = int.Parse(Console.ReadLine());
 
-int id;
+int id, val;
 
 for(int x = 0; x < cant; x++)
 {
-    Console.WriteLine("Ingrese el ID: ");
-    id = int.Parse(Console.ReadLine());
-    Console.WriteLine("Ingrese el nombre: ");
-    string nombre = Console.ReadLine();
+    do
+    { 
+        Console.WriteLine("Ingrese el ID: ");
+        id = int.Parse(Console.ReadLine());
+        
+        bool existe = productos.ContainsKey(id);
 
-    productos.Add(id, nombre);
+        if(existe == true)
+        {
+            Console.WriteLine("Ingreso un ID existente. ");
+            val = 1;
+        }
+
+        else
+        {
+            Console.WriteLine("Ingrese el nombre: ");
+            string nombre = Console.ReadLine();
+
+            val = 0;
+        }
+    }
+    while(val == 1);
 }
