@@ -6,7 +6,7 @@ estudiantes.Add(3, "Carlos");
 estudiantes.Add(4, "Marcos");
 estudiantes.Add(5, "Fernando");
 
-foreach()
+foreach(var item in estudiantes)
 {
-
+    Console.WriteLine($"ID: {item.Key}, Nombre: {item.Value}");
 }
