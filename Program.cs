@@ -1,26 +1,12 @@
 ﻿Dictionary<int, string> estudiantes = new Dictionary<int, string>();
 
-int id;
+estudiantes.Add(1, "Moisés");
+estudiantes.Add(2, "Pedro");
+estudiantes.Add(3, "Carlos");
+estudiantes.Add(4, "Marcos");
+estudiantes.Add(5, "Fernando");
 
-for (int x = 0; x < 3; x++)
+foreach()
 {
-    Console.WriteLine("\nIngrese el ID: ");
-    id = int.Parse(Console.ReadLine());
-    Console.WriteLine("Ingrese el nombre del estudiante: ");
-    string nombre = Console.ReadLine();
 
-    estudiantes.Add(id, nombre);
-}
-
-Console.WriteLine("Ingrese el ID del estudiante que desea ver: ");
-id = int.Parse(Console.ReadLine());
-
-if (estudiantes.ContainsKey(id) == true)
-{
-    Console.WriteLine(estudiantes[id]);
-}
-
-else
-{
-    Console.WriteLine("Ingreso un ID invalido. ");
 }
